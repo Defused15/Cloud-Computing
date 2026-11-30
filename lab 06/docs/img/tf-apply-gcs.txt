@@ -1,0 +1,33 @@
+module.Google-Storage.google_storage_bucket.book_bucket: Creating...
+module.Google-Storage.google_storage_bucket.book_bucket: Creation complete after 2s [id=cc2026-rct419-book-bucket]
+module.Google-Storage.google_storage_bucket_object.portada["una_historia_de_espana"]: Creating...
+module.Google-Storage.google_storage_bucket_object.portada["el_enigma_de_la_habitacion_622"]: Creating...
+module.Google-Storage.google_storage_bucket_object.portada["una_historia_de_espana"]: Creation complete after 0s [id=cc2026-rct419-book-bucket-una_historia_de_espana]
+module.Google-Storage.google_storage_bucket_object.portada["el_enigma_de_la_habitacion_622"]: Creation complete after 0s [id=cc2026-rct419-book-bucket-el_enigma_de_la_habitacion_622]
+module.Google-Storage.google_storage_object_access_control.publica["una_historia_de_espana"]: Creating...
+module.Google-Storage.google_storage_object_access_control.publica["el_enigma_de_la_habitacion_622"]: Creating...
+module.Google-Storage.google_storage_object_access_control.publica["una_historia_de_espana"]: Creation complete after 0s [id=cc2026-rct419-book-bucket/una_historia_de_espana/allUsers]
+module.Google-Storage.google_storage_object_access_control.publica["el_enigma_de_la_habitacion_622"]: Creation complete after 0s [id=cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622/allUsers]
+
+Warning: Applied changes may be incomplete
+
+The plan was created with the -target option in effect, so some changes
+requested in the configuration may have been ignored and the output values
+may not be fully updated. Run the following command to verify that no other
+changes are pending:
+    terraform plan
+
+Note that the -target option is not suitable for routine use, and is provided
+only for exceptional situations such as recovering from errors or mistakes,
+or when Terraform specifically suggests to use it as part of an error
+message.
+
+Apply complete! Resources: 5 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket_url = "https://storage.googleapis.com/cc2026-rct419-book-bucket"
+imagenes = [
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622",
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/una_historia_de_espana",
+]

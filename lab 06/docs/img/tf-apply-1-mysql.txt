@@ -1,0 +1,124 @@
+module.OpenStack.openstack_networking_secgroup_v2.lab06: Refreshing state... [id=2bb01cc8-1757-49fd-b2f5-729481c9b56d]
+module.OpenStack.openstack_networking_secgroup_rule_v2.mysql: Refreshing state... [id=028d8e04-bafb-4e77-a3cf-a8c04803bf15]
+module.OpenStack.openstack_networking_secgroup_rule_v2.ssh: Refreshing state... [id=7c263e4e-3086-46d2-ab08-0d5f7931ff1a]
+module.OpenStack.openstack_networking_secgroup_rule_v2.http: Refreshing state... [id=113164b5-d1a0-475c-a685-788d4732f31b]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+ <= read (data resources)
+
+Terraform will perform the following actions:
+
+  # module.OpenStack.openstack_compute_instance_v2.mysql will be created
+  + resource "openstack_compute_instance_v2" "mysql" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04 Master"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-mysql"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = "fb5012645970b070fd78e81f5b223f32a4ba628c"
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_mysql.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+Plan: 2 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + mysql_ip = (known after apply)
+module.OpenStack.openstack_compute_instance_v2.mysql: Creating...
+module.OpenStack.openstack_compute_instance_v2.mysql: Still creating... [00m10s elapsed]
+module.OpenStack.openstack_compute_instance_v2.mysql: Creation complete after 15s [id=17201c9c-b561-4656-91ac-5b2e07dd0c15]
+module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port: Reading...
+module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port: Read complete after 0s [id=adaf7ef2-68ff-4fd7-8d4a-04b973ccc376]
+module.OpenStack.module.fip_mysql.openstack_networking_floatingip_v2.ip: Creating...
+module.OpenStack.module.fip_mysql.openstack_networking_floatingip_v2.ip: Creation complete after 2s [id=34effb29-bb9e-4456-88ae-b83dbb71b372]
+
+Warning: Resource targeting is in effect
+
+You are creating a plan with the -target option, which means that the result
+of this plan may not represent all of the changes requested by the current
+configuration.
+
+The -target option is not for routine use, and is provided only for
+exceptional situations such as recovering from errors or mistakes, or when
+Terraform specifically suggests to use it as part of an error message.
+
+Warning: Applied changes may be incomplete
+
+The plan was created with the -target option in effect, so some changes
+requested in the configuration may have been ignored and the output values
+may not be fully updated. Run the following command to verify that no other
+changes are pending:
+    terraform plan
+
+Note that the -target option is not suitable for routine use, and is provided
+only for exceptional situations such as recovering from errors or mistakes,
+or when Terraform specifically suggests to use it as part of an error
+message.
+
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket_url = "https://storage.googleapis.com/cc2026-rct419-book-bucket"
+imagenes = [
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622",
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/una_historia_de_espana",
+]
+mysql_ip = "192.168.71.193"

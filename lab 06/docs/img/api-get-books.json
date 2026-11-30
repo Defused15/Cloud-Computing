@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "title": "Una historia de Espa\u00f1a",
+        "genre": "Historia",
+        "description": "Un relato ameno, personal, a ratos ir\u00f3nico, pero siempre \u00fanico, de nuestra accidentada historia a trav\u00e9s de los siglos. Una obra concebida por el autor para, en palabras suyas, \u00abdivertirme, releer y disfrutar; un pretexto para mirar atr\u00e1s desde los tiempos remotos hasta el presente, reflexionar un poco sobre ello y contarlo por escrito de una manera poco ortodoxa.",
+        "author": "Arturo P\u00e9rez-Reverte",
+        "publisher": "Alfaguara",
+        "pages": 256,
+        "image_url": "https://storage.googleapis.com/cc2026-rct419-book-bucket/una_historia_de_espana"
+    },
+    {
+        "id": 2,
+        "title": "El enigma de la habitaci\u00f3n 622",
+        "genre": "Ficci\u00f3n contempor\u00e1nea",
+        "description": "Vuelve el \u00abprincipito de la literatura negra contempor\u00e1nea, el ni\u00f1o mimado de la industria literaria\u00bb (GQ): el nuevo thriller de Jo\u00ebl Dicker es su novela m\u00e1s personal. ",
+        "author": "Jo\u00ebl Dicker",
+        "publisher": "Alfaguara",
+        "pages": 624,
+        "image_url": "https://storage.googleapis.com/cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622"
+    }
+]

@@ -1,0 +1,292 @@
+module.Google-Storage.google_storage_bucket.book_bucket: Refreshing state... [id=cc2026-rct419-book-bucket]
+module.Google-Storage.google_storage_bucket_object.portada["una_historia_de_espana"]: Refreshing state... [id=cc2026-rct419-book-bucket-una_historia_de_espana]
+module.Google-Storage.google_storage_bucket_object.portada["el_enigma_de_la_habitacion_622"]: Refreshing state... [id=cc2026-rct419-book-bucket-el_enigma_de_la_habitacion_622]
+module.Google-Storage.google_storage_object_access_control.publica["el_enigma_de_la_habitacion_622"]: Refreshing state... [id=cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622/allUsers]
+module.Google-Storage.google_storage_object_access_control.publica["una_historia_de_espana"]: Refreshing state... [id=cc2026-rct419-book-bucket/una_historia_de_espana/allUsers]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+ <= read (data resources)
+
+Terraform will perform the following actions:
+
+  # module.OpenStack.openstack_compute_instance_v2.book_api will be created
+  + resource "openstack_compute_instance_v2" "book_api" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-book-api"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = (known after apply)
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.openstack_compute_instance_v2.book_app will be created
+  + resource "openstack_compute_instance_v2" "book_app" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-book-app"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = (known after apply)
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.openstack_compute_instance_v2.mysql will be created
+  + resource "openstack_compute_instance_v2" "mysql" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-mysql"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = "fb5012645970b070fd78e81f5b223f32a4ba628c"
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.openstack_networking_secgroup_rule_v2.http will be created
+  + resource "openstack_networking_secgroup_rule_v2" "http" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 80
+      + port_range_min          = 80
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "0.0.0.0/0"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # module.OpenStack.openstack_networking_secgroup_rule_v2.mysql will be created
+  + resource "openstack_networking_secgroup_rule_v2" "mysql" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 3306
+      + port_range_min          = 3306
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "10.0.0.0/24"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # module.OpenStack.openstack_networking_secgroup_rule_v2.ssh will be created
+  + resource "openstack_networking_secgroup_rule_v2" "ssh" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 22
+      + port_range_min          = 22
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "0.0.0.0/0"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # module.OpenStack.openstack_networking_secgroup_v2.lab06 will be created
+  + resource "openstack_networking_secgroup_v2" "lab06" {
+      + all_tags    = (known after apply)
+      + description = "Lab 06: SSH, HTTP y MySQL interno"
+      + id          = (known after apply)
+      + name        = "rct419-lab06"
+      + region      = (known after apply)
+      + stateful    = (known after apply)
+      + tenant_id   = (known after apply)
+    }
+
+  # module.OpenStack.time_sleep.wait_5_minutes will be created
+  + resource "time_sleep" "wait_5_minutes" {
+      + create_duration = "5m"
+      + id              = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_api.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_api.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_app.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_app.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_mysql.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+Plan: 11 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + book_api_url = (known after apply)
+  + book_app_url = (known after apply)
+  + mysql_ip     = (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Saved the plan to: os.plan
+
+To perform exactly these actions, run the following command to apply:
+    terraform apply "os.plan"

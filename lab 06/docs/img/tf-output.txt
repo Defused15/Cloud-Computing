@@ -1,0 +1,8 @@
+book_api_url = "http://192.168.71.102/docs"
+book_app_url = "http://192.168.70.185"
+bucket_url = "https://storage.googleapis.com/cc2026-rct419-book-bucket"
+imagenes = [
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622",
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/una_historia_de_espana",
+]
+mysql_ip = "192.168.71.193"

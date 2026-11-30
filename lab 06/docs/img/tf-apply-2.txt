@@ -1,0 +1,224 @@
+module.OpenStack.openstack_networking_secgroup_v2.lab06: Refreshing state... [id=2bb01cc8-1757-49fd-b2f5-729481c9b56d]
+module.Google-Storage.google_storage_bucket.book_bucket: Refreshing state... [id=cc2026-rct419-book-bucket]
+module.Google-Storage.google_storage_bucket_object.portada["una_historia_de_espana"]: Refreshing state... [id=cc2026-rct419-book-bucket-una_historia_de_espana]
+module.Google-Storage.google_storage_bucket_object.portada["el_enigma_de_la_habitacion_622"]: Refreshing state... [id=cc2026-rct419-book-bucket-el_enigma_de_la_habitacion_622]
+module.Google-Storage.google_storage_object_access_control.publica["una_historia_de_espana"]: Refreshing state... [id=cc2026-rct419-book-bucket/una_historia_de_espana/allUsers]
+module.Google-Storage.google_storage_object_access_control.publica["el_enigma_de_la_habitacion_622"]: Refreshing state... [id=cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622/allUsers]
+module.OpenStack.openstack_networking_secgroup_rule_v2.ssh: Refreshing state... [id=7c263e4e-3086-46d2-ab08-0d5f7931ff1a]
+module.OpenStack.openstack_networking_secgroup_rule_v2.mysql: Refreshing state... [id=028d8e04-bafb-4e77-a3cf-a8c04803bf15]
+module.OpenStack.openstack_networking_secgroup_rule_v2.http: Refreshing state... [id=113164b5-d1a0-475c-a685-788d4732f31b]
+module.OpenStack.openstack_compute_instance_v2.mysql: Refreshing state... [id=17201c9c-b561-4656-91ac-5b2e07dd0c15]
+module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port: Reading...
+module.OpenStack.module.fip_mysql.data.openstack_networking_port_v2.port: Read complete after 0s [id=adaf7ef2-68ff-4fd7-8d4a-04b973ccc376]
+module.OpenStack.module.fip_mysql.openstack_networking_floatingip_v2.ip: Refreshing state... [id=34effb29-bb9e-4456-88ae-b83dbb71b372]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+ <= read (data resources)
+
+Terraform will perform the following actions:
+
+  # module.OpenStack.openstack_compute_instance_v2.book_api will be created
+  + resource "openstack_compute_instance_v2" "book_api" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04 Master"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-book-api"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = "674c7aad97344ccd92187b6b71ba43beb2411408"
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.openstack_compute_instance_v2.book_app will be created
+  + resource "openstack_compute_instance_v2" "book_app" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.small"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04 Master"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-book-app"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "rct419-lab06",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = (known after apply)
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # module.OpenStack.time_sleep.wait_5_minutes will be created
+  + resource "time_sleep" "wait_5_minutes" {
+      + create_duration = "5m"
+      + id              = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_api.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_api.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_app.data.openstack_networking_port_v2.port will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "port" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + fixed_ip               = (known after apply)
+      + id                     = (known after apply)
+    }
+
+  # module.OpenStack.module.fip_app.openstack_networking_floatingip_v2.ip will be created
+  + resource "openstack_networking_floatingip_v2" "ip" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+Plan: 5 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + book_api_url = (known after apply)
+  + book_app_url = (known after apply)
+module.OpenStack.time_sleep.wait_5_minutes: Creating...
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [00m10s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [00m20s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [00m30s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [00m40s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [00m50s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m00s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m10s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m20s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m30s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m40s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [01m50s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m00s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m10s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m20s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m30s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m40s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [02m50s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m00s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m10s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m20s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m30s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m40s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [03m50s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m00s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m10s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m20s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m30s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m40s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Still creating... [04m50s elapsed]
+module.OpenStack.time_sleep.wait_5_minutes: Creation complete after 5m0s [id=2026-11-30T14:42:44Z]
+module.OpenStack.openstack_compute_instance_v2.book_api: Creating...
+module.OpenStack.openstack_compute_instance_v2.book_api: Still creating... [00m10s elapsed]
+module.OpenStack.openstack_compute_instance_v2.book_api: Creation complete after 14s [id=e994e5ff-1f75-49c0-af3e-28e67639f23f]
+module.OpenStack.module.fip_api.data.openstack_networking_port_v2.port: Reading...
+module.OpenStack.openstack_compute_instance_v2.book_app: Creating...
+module.OpenStack.module.fip_api.data.openstack_networking_port_v2.port: Read complete after 1s [id=56a2cdb0-46f4-44ca-b235-39ab1c5213ec]
+module.OpenStack.module.fip_api.openstack_networking_floatingip_v2.ip: Creating...
+module.OpenStack.module.fip_api.openstack_networking_floatingip_v2.ip: Creation complete after 1s [id=ed3d65d2-8740-42ff-b94f-3774e241cfaf]
+module.OpenStack.openstack_compute_instance_v2.book_app: Still creating... [00m10s elapsed]
+module.OpenStack.openstack_compute_instance_v2.book_app: Creation complete after 14s [id=52ad052c-016c-4f96-be2a-b62ec99bccb5]
+module.OpenStack.module.fip_app.data.openstack_networking_port_v2.port: Reading...
+module.OpenStack.module.fip_app.data.openstack_networking_port_v2.port: Read complete after 0s [id=bdd1d2b1-15d6-4125-ba61-a33cc1528261]
+module.OpenStack.module.fip_app.openstack_networking_floatingip_v2.ip: Creating...
+module.OpenStack.module.fip_app.openstack_networking_floatingip_v2.ip: Creation complete after 2s [id=2fd3f6c9-2462-4dea-ac27-3b56c77fefd1]
+
+Apply complete! Resources: 5 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+book_api_url = "http://192.168.71.102/docs"
+book_app_url = "http://192.168.70.185"
+bucket_url = "https://storage.googleapis.com/cc2026-rct419-book-bucket"
+imagenes = [
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/el_enigma_de_la_habitacion_622",
+  "https://storage.googleapis.com/cc2026-rct419-book-bucket/una_historia_de_espana",
+]
+mysql_ip = "192.168.71.193"

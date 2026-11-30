@@ -1,0 +1,6 @@
+books-api ualmtorres/books-api:v0 0.0.0.0:80->3000/tcp, [::]:80->3000/tcp Up 8 seconds
+[Nest] 18   - 11/30/2026, 2:44:36 PM   [RouterExplorer] Mapped {/api/v1/books/:bookId, GET} route +1ms
+[Nest] 18   - 11/30/2026, 2:44:36 PM   [RouterExplorer] Mapped {/api/v1/books, POST} route +1ms
+[Nest] 18   - 11/30/2026, 2:44:36 PM   [RouterExplorer] Mapped {/api/v1/books/:bookId, DELETE} route +1ms
+[Nest] 18   - 11/30/2026, 2:44:36 PM   [RouterExplorer] Mapped {/api/v1/books/:bookId, PUT} route +0ms
+[Nest] 18   - 11/30/2026, 2:44:36 PM   [NestApplication] Nest application successfully started +3ms
