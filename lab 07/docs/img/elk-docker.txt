@@ -1,0 +1,3 @@
+docker-elk-kibana-1  docker-elk-kibana  Up 7 minutes
+docker-elk-logstash-1  docker-elk-logstash  Up 7 minutes
+docker-elk-elasticsearch-1  docker-elk-elasticsearch  Up 8 minutes

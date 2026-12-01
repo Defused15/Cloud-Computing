@@ -28,12 +28,12 @@ lab 06/
 
 ## Recursos
 
-| Recurso | Proveedor | Dirección |
-|---|---|---|
-| Bucket `cc2026-rct419-book-bucket` | Google Cloud Storage | https://storage.googleapis.com/cc2026-rct419-book-bucket |
-| VM `rct419-mysql` | OpenStack | `192.168.71.193` (3306 solo desde la red interna) |
-| VM `rct419-book-api` | OpenStack | `http://192.168.71.102/docs` |
-| VM `rct419-book-app` | OpenStack | `http://192.168.70.185` |
+| Recurso | Proveedor | Dirección | Estado |
+|---|---|---|---|
+| Bucket `cc2026-rct419-book-bucket` | Google Cloud Storage | https://storage.googleapis.com/cc2026-rct419-book-bucket | Activo |
+| VM `rct419-mysql` | OpenStack | `192.168.71.193` (3306 solo desde la red interna) | Eliminada (cuota para el Lab 07) |
+| VM `rct419-book-api` | OpenStack | `http://192.168.71.102/docs` | Eliminada (cuota para el Lab 07) |
+| VM `rct419-book-app` | OpenStack | `http://192.168.70.185` | Eliminada (cuota para el Lab 07) |
 
 ## Cómo reproducirlo
 

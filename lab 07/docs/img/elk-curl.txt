@@ -1,0 +1,17 @@
+{
+  "name" : "elasticsearch",
+  "cluster_name" : "docker-cluster",
+  "cluster_uuid" : "6k-nHs-XRcWecAO76EXzgQ",
+  "version" : {
+    "number" : "8.19.6",
+    "build_flavor" : "default",
+    "build_type" : "docker",
+    "build_hash" : "d2c42d91a1eb9e14b1a37c4d87eb2533ec859e2b",
+    "build_date" : "2025-10-21T22:05:27.062491219Z",
+    "build_snapshot" : false,
+    "lucene_version" : "9.12.2",
+    "minimum_wire_compatibility_version" : "7.17.0",
+    "minimum_index_compatibility_version" : "7.0.0"
+  },
+  "tagline" : "You Know, for Search"
+}

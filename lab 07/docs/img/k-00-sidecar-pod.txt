@@ -1,0 +1,5 @@
+pod/sidecar-pod created
+NAME          READY   STATUS    RESTARTS   AGE
+sidecar-pod   2/2     Running   0          15s
+--- logs sidecar-container
+Hello from the sidecar container!

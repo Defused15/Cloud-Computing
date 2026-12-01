@@ -1,0 +1,9 @@
+pod "multi-container-pod" deleted from default namespace
+{"error":{"root_cause":[{"type":"illegal_argument_exception","reason":"Wildcard expressions or all indices are not allowed"}],"type":"illegal_argument_exception","reason":"Wildcard expressions or all indices are not allowed"},"status":400}
+secret/elk-credenciales configured
+configmap/fluentd-config unchanged
+pod/multi-container-pod created
+pod/multi-container-pod condition met
+NAME                  READY   STATUS    RESTARTS   AGE
+multi-container-pod   2/2     Running   0          2s
+sidecar-pod           2/2     Running   0          2m29s

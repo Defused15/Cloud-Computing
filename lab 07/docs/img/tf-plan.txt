@@ -1,0 +1,215 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+ <= read (data resources)
+
+Terraform will perform the following actions:
+
+  # data.openstack_networking_port_v2.elk will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "elk" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + id                     = (known after apply)
+      + network_id             = (known after apply)
+    }
+
+  # data.openstack_networking_port_v2.minikube will be read during apply
+  # (config refers to values not yet known)
+ <= data "openstack_networking_port_v2" "minikube" {
+      + all_fixed_ips          = (known after apply)
+      + all_security_group_ids = (known after apply)
+      + all_tags               = (known after apply)
+      + allowed_address_pairs  = (known after apply)
+      + binding                = (known after apply)
+      + device_id              = (known after apply)
+      + dns_assignment         = (known after apply)
+      + extra_dhcp_option      = (known after apply)
+      + id                     = (known after apply)
+      + network_id             = (known after apply)
+    }
+
+  # openstack_compute_instance_v2.elk will be created
+  + resource "openstack_compute_instance_v2" "elk" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.large"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04 Master"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-elk"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "default",
+          + "rct419-lab07",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = "cbc0fdb73e422d9554f6fe43b9c8c5580a25fcbf"
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # openstack_compute_instance_v2.minikube will be created
+  + resource "openstack_compute_instance_v2" "minikube" {
+      + access_ip_v4        = (known after apply)
+      + access_ip_v6        = (known after apply)
+      + all_metadata        = (known after apply)
+      + all_tags            = (known after apply)
+      + availability_zone   = (known after apply)
+      + created             = (known after apply)
+      + flavor_id           = (known after apply)
+      + flavor_name         = "m1.medium"
+      + force_delete        = false
+      + hypervisor_hostname = (known after apply)
+      + id                  = (known after apply)
+      + image_id            = (known after apply)
+      + image_name          = "Ubuntu Noble 24.04 Master"
+      + key_pair            = "rct419-key"
+      + name                = "rct419-minikube"
+      + power_state         = "active"
+      + region              = (known after apply)
+      + security_groups     = [
+          + "default",
+          + "rct419-lab07",
+        ]
+      + stop_before_destroy = false
+      + updated             = (known after apply)
+      + user_data           = "f98ed3705d982742e7587e808381d42b258409ec"
+
+      + network {
+          + access_network = false
+          + fixed_ip_v4    = (known after apply)
+          + fixed_ip_v6    = (known after apply)
+          + mac            = (known after apply)
+          + name           = "red-rct419-MII2027"
+          + port           = (known after apply)
+          + uuid           = (known after apply)
+        }
+    }
+
+  # openstack_networking_floatingip_v2.elk will be created
+  + resource "openstack_networking_floatingip_v2" "elk" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+  # openstack_networking_floatingip_v2.minikube will be created
+  + resource "openstack_networking_floatingip_v2" "minikube" {
+      + address    = (known after apply)
+      + all_tags   = (known after apply)
+      + dns_domain = (known after apply)
+      + dns_name   = (known after apply)
+      + fixed_ip   = (known after apply)
+      + id         = (known after apply)
+      + pool       = "public1"
+      + port_id    = (known after apply)
+      + region     = (known after apply)
+      + subnet_id  = (known after apply)
+      + tenant_id  = (known after apply)
+    }
+
+  # openstack_networking_secgroup_rule_v2.elasticsearch will be created
+  + resource "openstack_networking_secgroup_rule_v2" "elasticsearch" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 9200
+      + port_range_min          = 9200
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "0.0.0.0/0"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # openstack_networking_secgroup_rule_v2.kibana will be created
+  + resource "openstack_networking_secgroup_rule_v2" "kibana" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 5601
+      + port_range_min          = 5601
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "0.0.0.0/0"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # openstack_networking_secgroup_rule_v2.ssh will be created
+  + resource "openstack_networking_secgroup_rule_v2" "ssh" {
+      + direction               = "ingress"
+      + ethertype               = "IPv4"
+      + id                      = (known after apply)
+      + port_range_max          = 22
+      + port_range_min          = 22
+      + protocol                = "tcp"
+      + region                  = (known after apply)
+      + remote_address_group_id = (known after apply)
+      + remote_group_id         = (known after apply)
+      + remote_ip_prefix        = "0.0.0.0/0"
+      + security_group_id       = (known after apply)
+      + tenant_id               = (known after apply)
+    }
+
+  # openstack_networking_secgroup_v2.lab07 will be created
+  + resource "openstack_networking_secgroup_v2" "lab07" {
+      + all_tags    = (known after apply)
+      + description = "SSH, Kibana y Elasticsearch para el Lab 07"
+      + id          = (known after apply)
+      + name        = "rct419-lab07"
+      + region      = (known after apply)
+      + stateful    = (known after apply)
+      + tenant_id   = (known after apply)
+    }
+
+Plan: 8 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + elasticsearch_url = (known after apply)
+  + elk_ip_privada    = (known after apply)
+  + kibana_url        = (known after apply)
+  + minikube_ip       = (known after apply)
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.

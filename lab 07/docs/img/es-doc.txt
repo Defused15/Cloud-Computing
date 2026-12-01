@@ -1,0 +1,17 @@
+{
+  "hits" : {
+    "total" : {
+      "value" : 6,
+      "relation" : "eq"
+    },
+    "hits" : [
+      {
+        "_index" : "logstash-2026.12.01",
+        "_source" : {
+          "message" : "What is politics? Political system is equal to development politics plus political politics. (Abdul Kalam)",
+          "@timestamp" : "2026-12-01T10:47:16.671154575+00:00"
+        }
+      }
+    ]
+  }
+}

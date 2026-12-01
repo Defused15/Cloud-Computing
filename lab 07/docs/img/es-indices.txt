@@ -1,0 +1,2 @@
+health status index               docs.count store.size
+yellow open   logstash-2026.12.01          6     27.8kb

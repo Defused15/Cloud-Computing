@@ -1,0 +1,8 @@
+2026-12-01 10:44:15 +0000 [info]: starting fluentd-1.16.5 pid=7 ruby="3.2.3"
+2026-12-01 10:44:15 +0000 [info]: spawn command to main:  cmdline=["/usr/local/bin/ruby", "-Eascii-8bit:ascii-8bit", "/fluentd/vendor/bundle/ruby/3.2.
+2026-12-01 10:44:16 +0000 [info]: #0 init worker0 logger path=nil rotate_age=nil rotate_size=nil
+2026-12-01 10:44:16 +0000 [info]: adding match pattern="citas" type="elasticsearch"
+2026-12-01 10:44:17 +0000 [info]: adding source type="tail"
+2026-12-01 10:44:17 +0000 [info]: #0 starting fluentd worker pid=15 ppid=7 worker=0
+2026-12-01 10:44:17 +0000 [info]: #0 following tail of /var/log/app.log
+2026-12-01 10:44:17 +0000 [info]: #0 fluentd worker is now running worker=0

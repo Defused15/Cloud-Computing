@@ -10,8 +10,9 @@
 | 03 | Despliegue mixto en modo PaaS y en modo IaaS (Cloud SQL, Vercel, App Engine) | [`lab 03`](lab%2003/) |
 | 05 | Despliegue de contenedores en OpenStack y en Google Cloud (Docker Hub, Compute Engine, Cloud Run) | [`lab 05`](lab%2005/) |
 | 06 | Despliegue automatizado con Terraform (Google Cloud Storage + OpenStack) | [`lab 06`](lab%2006/) |
+| 07 | Uso de sidecars en Kubernetes (Minikube, Fluentd y ELK en OpenStack) | [`lab 07`](lab%2007/) |
 
-Cada carpeta tiene el informe en PDF y Word (`LabNN-Roberto-Castillo.pdf/.docx`). En `docs/img/` están las capturas y las salidas de los comandos que aparecen en el informe, y en `scripts/`, `codigo/` y `terraform/` los ficheros usados en el despliegue.
+Cada carpeta tiene el informe en PDF y Word (`LabNN-Roberto-Castillo.pdf/.docx`). En `docs/img/` están las capturas y las salidas de los comandos que aparecen en el informe, y en `scripts/`, `codigo/`, `terraform/` y `k8s/` los ficheros usados en el despliegue.
 
 ## Cuentas y proyectos
 
@@ -39,7 +40,9 @@ Cada carpeta tiene el informe en PDF y Word (`LabNN-Roberto-Castillo.pdf/.docx`)
 | 05 | VM `web-estatica-basica` (g1-small, Container-Optimized OS) | Google Cloud | `http://34.76.223.195` | Detenida (ver vídeo) |
 | 05 | Servicio `web-estatica-basica` | Cloud Run | https://web-estatica-basica-411000775826.europe-west1.run.app | Escala a 0 sin tráfico |
 | 06 | Bucket `cc2026-rct419-book-bucket` (2 portadas públicas) | Google Cloud Storage | https://storage.googleapis.com/cc2026-rct419-book-bucket | Activo |
-| 06 | VMs `rct419-mysql`, `rct419-book-api`, `rct419-book-app` (Terraform) | OpenStack | `192.168.71.193`, `http://192.168.71.102/docs`, `http://192.168.70.185` | En marcha |
+| 06 | VMs `rct419-mysql`, `rct419-book-api`, `rct419-book-app` (Terraform) | OpenStack | — | Eliminadas con `terraform destroy` para liberar cuota para el Lab 07 |
+| 07 | VM `rct419-elk` (Elasticsearch, Logstash y Kibana) | OpenStack | `192.168.70.139` (Kibana en el puerto 5601) | En marcha |
+| 07 | VM `rct419-minikube` (pod con sidecar Fluentd) | OpenStack | `192.168.70.128` | En marcha |
 
 ## Repositorios relacionados
 

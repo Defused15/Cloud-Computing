@@ -1,0 +1,30 @@
+# Configuración de Fluentd. Se monta en /fluentd/etc, por eso la clave es fluent.conf
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: fluentd-config
+data:
+  fluent.conf: |
+    # Fuente: el fichero que escribe el generador de citas
+    <source>
+      @type tail
+      format none
+      path /var/log/app.log
+      pos_file /var/log/app.log.pos
+      tag citas
+    </source>
+
+    # Destino: Elasticsearch del servidor ELK (índices logstash-AAAA.MM.DD)
+    <match citas>
+      @type elasticsearch
+      host "#{ENV['FLUENT_ELASTICSEARCH_HOST']}"
+      port "#{ENV['FLUENT_ELASTICSEARCH_PORT']}"
+      scheme "#{ENV['FLUENT_ELASTICSEARCH_SCHEME']}"
+      user "#{ENV['FLUENT_ELASTICSEARCH_USER']}"
+      password "#{ENV['FLUENT_ELASTICSEARCH_PASSWORD']}"
+      logstash_format true
+      suppress_type_name true
+      <buffer>
+        flush_interval 5s
+      </buffer>
+    </match>
