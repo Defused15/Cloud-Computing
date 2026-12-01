@@ -41,8 +41,8 @@ Cada carpeta tiene el informe en PDF y Word (`LabNN-Roberto-Castillo.pdf/.docx`)
 | 05 | Servicio `web-estatica-basica` | Cloud Run | https://web-estatica-basica-411000775826.europe-west1.run.app | Escala a 0 sin tráfico |
 | 06 | Bucket `cc2026-rct419-book-bucket` (2 portadas públicas) | Google Cloud Storage | https://storage.googleapis.com/cc2026-rct419-book-bucket | Activo |
 | 06 | VMs `rct419-mysql`, `rct419-book-api`, `rct419-book-app` (Terraform) | OpenStack | — | Eliminadas con `terraform destroy` para liberar cuota para el Lab 07 |
-| 07 | VM `rct419-elk` (Elasticsearch, Logstash y Kibana) | OpenStack | `192.168.70.139` (Kibana en el puerto 5601) | En marcha |
-| 07 | VM `rct419-minikube` (pod con sidecar Fluentd) | OpenStack | `192.168.70.128` | En marcha |
+| 07 | VM `rct419-elk` (Elasticsearch, Logstash y Kibana) | OpenStack | `192.168.70.139` (Kibana en el puerto 5601) | Apagada |
+| 07 | VM `rct419-minikube` (pod con sidecar Fluentd) | OpenStack | `192.168.70.128` | Apagada |
 
 ## Repositorios relacionados
 

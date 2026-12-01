@@ -54,5 +54,5 @@ ssh -L 5601:localhost:5601 ubuntu@<ip-elk>   # http://localhost:5601, usuario el
 
 | Recurso | Plataforma | Dirección | Estado |
 |---|---|---|---|
-| VM `rct419-elk` (m1.large, ELK) | OpenStack | `192.168.70.139` (Kibana en el puerto 5601) | En marcha |
-| VM `rct419-minikube` (m1.medium, Minikube) | OpenStack | `192.168.70.128` | En marcha |
+| VM `rct419-elk` (m1.large, ELK) | OpenStack | `192.168.70.139` (Kibana en el puerto 5601) | Apagada |
+| VM `rct419-minikube` (m1.medium, Minikube) | OpenStack | `192.168.70.128` | Apagada |
